@@ -1,8 +1,8 @@
 # Issue tracker: GitHub
 
-Issues and specs live in GitHub Issues for Francis-Lee-210/INFOSYS-A3.
+Issues and specs live in GitHub Issues for Francis-Lee-210/Billing-Review-Lite.
 Use the gh CLI from this checkout, or pass
---repo Francis-Lee-210/INFOSYS-A3 explicitly.
+--repo Francis-Lee-210/Billing-Review-Lite explicitly.
 
 ## Conventions
 

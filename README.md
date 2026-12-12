@@ -1,4 +1,45 @@
-# INFOSYS A3 — Spark group workspace
+# Billing Review Lite
+
+Billing Review Lite is a three-screen prototype built by a University of Auckland INFOSYS 704 team. It helps someone inspect a billing request, understand the reported amounts and record what they intend to do next. The demo works offline with sample data. The optional SAP sandbox mode uses billing-request records, which do not establish payment, plan eligibility or account history.
+
+## Try the demo
+
+Install Node.js 22 or later, then run:
+
+```sh
+cd app
+npm start
+```
+
+Open <http://127.0.0.1:6285/> and select **Try with demo data**. Choose a document, review its cost evidence and record an intention. The receipt is stored and checked in the same browser. See the [application guide](app/README.md) for source options, recovery behavior and test commands.
+
+![Cost evidence screen using fixture data](docs/validation/issue-36-after-03-cost.png)
+
+The [demo walkthrough](docs/validation/issue-36-acceptance.md) includes the document, cost, decision and saved-receipt screens.
+
+## Architecture
+
+The interface uses plain HTML, CSS and JavaScript. A local Node.js HTTP adapter serves the interface and reads the approved SAP OData V2 sandbox service when a key is supplied. Application modules validate document linkage, hold exact decimal figures and use browser storage for one minimal receipt. Playwright tests exercise the offline fixtures and injected failure cases. The application has no runtime package dependencies.
+
+## My contributions
+
+- Set up the project repository and organised implementation and assessment work in GitHub Issues.
+- Implemented the SAP billing-request reader and cost-evidence flow, including a separate selected-document read. [Reader PR](https://github.com/Francis-Lee-210/Billing-Review-Lite/pull/18) · [Cost evidence PR](https://github.com/Francis-Lee-210/Billing-Review-Lite/pull/19)
+- Assembled the runnable source package, worked with Xuan on receipt recovery and independently verified the final package. [Package PR](https://github.com/Francis-Lee-210/Billing-Review-Lite/pull/30) · [Recovery PR](https://github.com/Francis-Lee-210/Billing-Review-Lite/pull/32) · [Final acceptance](docs/validation/issue-4-final-acceptance.md)
+
+## Team and project origin
+
+This team project explored a plan-review scenario for INFOSYS 704 Assignment 3 at the University of Auckland. Rae Huang proposed the selected solution and built the intention and receipt flow. Ryan Li implemented pagination and connection recovery and adapted the process design. Xuan Zeng integrated the three screens, keyboard navigation and storage-recovery fixes. Francis Lee worked on the API reader, cost evidence and source handoff. See the [team contribution snapshot](docs/team/contribution-snapshot.md) for the dated record and its supporting PRs.
+
+## Development history
+
+- [Collaboration archive](docs/collaboration/README.md) — source-linked issues, pull requests and reviews.
+- [Source package guide](README-SOURCE.md) — how to check and run a packaged release.
+- [Final engineering acceptance](docs/validation/issue-4-final-acceptance.md) — package checks, fixture tests and the October 2026 SAP sandbox walkthrough.
+
+---
+
+## Original INFOSYS A3 workspace notes
 
 小组的A3候选比较、SAP API参考、技术练习和后续应用开发资料。
 
