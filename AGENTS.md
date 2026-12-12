@@ -13,7 +13,7 @@ and unrelated personal development history.
 
 ### Issue tracker
 
-Use GitHub Issues in Francis-Lee-210/INFOSYS-A3. Read
+Use GitHub Issues in Francis-Lee-210/Billing-Review-Lite. Read
 `docs/agents/issue-tracker.md` before issue or spec operations.
 
 ### Triage labels
